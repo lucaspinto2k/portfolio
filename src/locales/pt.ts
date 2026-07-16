@@ -430,6 +430,30 @@ export const pt = {
     phone: "Telefone",
     whatsapp: "Conversar no WhatsApp"
   },
+  companies: {
+    title: "Empresas com as quais trabalhei",
+    subtitle: "(como funcionário ou prestador de serviços)"
+  },
+  testimonials: {
+    title: "Depoimentos",
+    items: [
+      {
+        quote: "Lucas integrou minha equipe por mais de 3 anos, demonstrando grande curiosidade intelectual, paixão por IA e uma notável habilidade para explorar novos caminhos na resolução de problemas.\n\nEle se destacou em projetos que exigiam criatividade, onde sua capacidade de pensar 'fora da caixa' foi um diferencial valioso para a equipe.\n\nLucas é de fácil convivência e sempre disposto a aprender. Recomendo-o fortemente para posições que valorizem sua capacidade de gerar ideias e sua afinidade com tecnologia.",
+        name: "Alex Arima",
+        title: "Head of Marketing for South America @ Robert Half"
+      },
+      {
+        quote: "Sortudos são aqueles que têm o Lucas em sua equipe. Além de seu profissionalismo e presteza, seu bom humor traz leveza ao estresse do dia a dia, e você nunca ficará sem uma curiosidade divertida sobre as peculiaridades da vida.\n\nO Lucas ajudou toda a equipe na reconstrução do site, otimizando e humanizando inúmeros artigos do blog, ensinou a equipe sobre novas ferramentas e estava sempre pronto para ir além. O Lucas é o tipo de colega de equipe que torna o trabalho melhor e o dia a dia mais leve.",
+        name: "Ana Laura Marques",
+        title: "Digital Content Creator @ Wise"
+      },
+      {
+        quote: "Lucas é um gerente de conteúdo excepcional com um histórico comprovado de sucesso em marketing de conteúdo e SEO.\n\nEle se destaca no desenvolvimento e execução de estratégias de conteúdo eficazes, na criação de conteúdo de alta qualidade e no gerenciamento eficiente de projetos. Suas fortes habilidades analíticas permitem que ele acompanhe o desempenho do conteúdo e tome decisões baseadas em dados.\n\nLucas é um profissional altamente motivado e colaborativo, que entrega consistentemente resultados excepcionais. Eu o recomendo fortemente para qualquer função de gerenciamento de conteúdo.",
+        name: "Ernie Kim",
+        title: "Content Marketing Manager @ Advanced Navigation"
+      }
+    ]
+  },
   footer: {
     rights: "Todos os direitos reservados.",
     builtWith: "Feito com React, Tailwind CSS e paixão.",

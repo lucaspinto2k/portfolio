@@ -430,6 +430,30 @@ export const en = {
     phone: "Phone",
     whatsapp: "Chat on WhatsApp"
   },
+  companies: {
+    title: "Companies I've Worked With",
+    subtitle: "(as an employee or service provider)"
+  },
+  testimonials: {
+    title: "Testimonials",
+    items: [
+      {
+        quote: "Lucas was part of my team for over 3 years, demonstrating great intellectual curiosity, a passion for AI, and a remarkable ability to explore new ways to solve problems.\n\nHe stood out in projects requiring creativity, where his capacity to think 'outside the box' was a valuable differentiator for the team.\n\nLucas is easy to get along with and always willing to learn. I highly recommend him for positions that value idea generation and his strong affinity with technology.",
+        name: "Alex Arima",
+        title: "Head of Marketing for South America @ Robert Half"
+      },
+      {
+        quote: "Lucky are those who have Lucas on their team. Beyond his professionalism and helpfulness, his good humor brings a lightness to everyday stress, and you'll never be without a fun fact about life's peculiarities.\n\nLucas assisted the entire team in rebuilding the website, optimizing and humanizing countless blog articles, taught the team about new tools, and was always ready to go above and beyond. Lucas is the kind of teammate who makes work better and daily life lighter.",
+        name: "Ana Laura Marques",
+        title: "Digital Content Creator @ Wise"
+      },
+      {
+        quote: "Lucas is an exceptional content manager with a proven track record of success in content marketing and SEO.\n\nHe excels at developing and executing effective content strategies, creating high-quality content, and managing projects efficiently. His strong analytical skills enable him to track content performance and make data-driven decisions.\n\nLucas is a highly motivated and collaborative team player who consistently delivers outstanding results. I wholeheartedly recommend him for any content management role.",
+        name: "Ernie Kim",
+        title: "Content Marketing Manager @ Advanced Navigation"
+      }
+    ]
+  },
   footer: {
     rights: "All rights reserved.",
     builtWith: "Built with React, Tailwind CSS, and passion.",
